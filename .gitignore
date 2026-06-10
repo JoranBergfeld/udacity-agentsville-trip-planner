@@ -8,8 +8,6 @@ env/
 .env.*
 *.key
 
-# uv
-uv.lock
 
 # Python
 __pycache__/
